@@ -1,0 +1,96 @@
+/* Main site variables and reset */
+:root{
+    --bg:#071026; --card:#091426; --muted:#9fb8cf; --accent:#00bcd4; --star:#ffcc00; --glass:rgba(255,255,255,0.04);
+    --radius:14px; --max-width:1100px; --focus:3px solid #ffd966;
+    --base-font: 'Inter', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    --text: #eaf6ff;
+    --transition: 220ms ease;
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{
+    margin:0; font-family:var(--base-font); background:linear-gradient(180deg,var(--bg) 0%, #04102c 120%); color:var(--text);
+    -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale; line-height:1.45;
+    transition:background var(--transition);
+  }
+  /* Container */
+  .container{max-width:var(--max-width); margin:0 auto; padding:1rem;}
+  
+  /* Skip link */
+  .skip-link{position:absolute;left:-999px;top:auto;width:1px;height:1px;overflow:hidden}
+  .skip-link:focus{left:1rem;top:1rem;width:auto;height:auto;padding:.5rem 1rem;background:#fff;color:#000;border-radius:6px;z-index:9999}
+  
+  /* Header */
+  .header-inner{display:flex;align-items:center;justify-content:space-between;padding:1rem 0}
+  .logo{display:flex;gap:.6rem;align-items:center;text-decoration:none;color:var(--text)}
+  .brand{font-weight:700}
+  .main-nav{position:relative}
+  .nav-list{list-style:none;margin:0;padding:0;display:flex;gap:.75rem}
+  .nav-list a{color:var(--text);text-decoration:none;padding:.4rem .6rem;border-radius:8px}
+  .nav-list a:focus{outline:var(--focus);}
+  
+  /* Nav toggle for small screens */
+  .nav-toggle{display:none}
+  
+  /* Hero */
+  .hero{position:relative;min-height:48vh;display:flex;align-items:center;color:var(--text);overflow:hidden}
+  #particles-js{position:absolute;inset:0;z-index:0}
+  .hero-content{position:relative;z-index:2;padding:4rem 1rem}
+  .hero h1{font-size:2.2rem;margin:0 0 .5rem}
+  .lead{color:var(--muted);max-width:60ch}
+  
+  /* Buttons */
+  .btn{display:inline-block;padding:.6rem 1rem;border-radius:10px;background:linear-gradient(90deg,var(--accent),#6fe8e9);color:#002834;text-decoration:none;border:none;cursor:pointer;font-weight:600}
+  .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--text)}
+  .btn.primary{box-shadow:0 8px 20px rgba(0,188,212,0.12)}
+  .btn.secondary{background:#0a2940;color:var(--text)}
+  
+  /* Feature grid */
+  .feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin-top:1rem}
+  .feature-grid li{background:var(--card);padding:1rem;border-radius:12px;box-shadow:0 6px 20px rgba(2,6,23,.6);transition:transform var(--transition)}
+  .feature-grid li:focus-within, .feature-grid li:hover{transform:translateY(-6px)}
+  
+  /* Planet cards */
+  .planet-card{display:flex;gap:1rem;align-items:center;background:linear-gradient(180deg,var(--card),rgba(9,20,38,.6));padding:1rem;border-radius:12px;box-shadow:0 6px 28px rgba(0,0,0,0.6)}
+  .planet-card img{width:320px;height:auto;border-radius:8px;flex-shrink:0}
+  .planet-body h3{margin:.2rem 0 0}
+  .card-actions{margin-top:.6rem;display:flex;gap:.5rem}
+  
+  /* Accessibility controls */
+  .accessibility-controls{display:flex;gap:.4rem}
+  .accessibility-controls button{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--text);padding:.35rem .5rem;border-radius:6px}
+  
+  /* Footer */
+  .footer-inner{display:flex;justify-content:space-between;align-items:center;padding:1.5rem 0;color:var(--muted)}
+  
+  /* Media & Gallery */
+  .media-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin-top:1rem}
+  .media-grid figure{margin:0;background:var(--card);padding:0.6rem;border-radius:12px}
+  .media-grid img, .media-grid video{width:100%;height:auto;border-radius:8px;display:block}
+  
+  /* Interactive carousel */
+  #carousel{display:flex;gap:.6rem;align-items:center;margin-top:.8rem}
+  .card{padding:1rem;background:var(--glass);border-radius:10px;min-width:120px;text-align:center}
+  .card:focus{outline:var(--focus); transform:translateY(-6px)}
+  .card.active{box-shadow:0 10px 30px rgba(0,0,0,0.6);transform:scale(1.04)}
+  
+  /* Collapsible */
+  .collapsible{padding:1rem;background:rgba(255,255,255,0.02);border-radius:8px;margin-top:.6rem}
+  
+  /* Responsiveness */
+  @media (max-width:760px){
+    .hero-content{padding:2rem}
+    .nav-list{display:none}
+    .nav-toggle{display:inline-block}
+    .planet-card{flex-direction:column}
+  }
+  
+  /* Focus visible style */
+  :focus{outline:none}
+  :focus-visible{outline:var(--focus);outline-offset:2px}
+  
+  /* High contrast mode toggle */
+  body.high-contrast{background:#000;color:#fff}
+  body.high-contrast .btn{background:#fff;color:#000}
+  body.high-contrast .feature-grid li{border:2px solid #fff}
+  

@@ -1,0 +1,22 @@
+/* Accessibility-specific CSS */
+/* Respect user reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+    * { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; scroll-behavior: auto !important; }
+  }
+  
+  /* Larger text utility classes toggled by JS */
+  html.large-text { font-size: 120%; }
+  html.small-text { font-size: 92%; }
+  
+  /* Visible focus helpers for keyboard users */
+  a:focus, button:focus, input:focus, select:focus, textarea:focus { box-shadow: 0 0 0 4px rgba(0,188,212,0.18); border-radius:6px; }
+  
+  /* Visually-hidden but focusable for accessible landmarks */
+  .visually-hidden-focusable { position: absolute; left: -9999px; top: auto; width: 1px; height: 1px; overflow: hidden;}
+  .visually-hidden-focusable:focus { position: static; width:auto; height:auto; left:auto; padding:.5rem; background:#fff; color:#000; border-radius:6px; }
+  
+  @media print {
+    body { background: #fff; color: #000; }
+    .hero, .interactive, .media-grid { display:none; }
+  }
+  

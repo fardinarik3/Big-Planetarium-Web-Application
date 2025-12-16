@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planets | Milky Way Planetarium</title>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/accessibility.css">
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+    <!-- ICON CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<style>
+
+/* GRID LAYOUT */
+.grid,
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    width: 85%;
+    margin: auto;
+}
+
+/* CARD STYLE */
+.planet-card,
+.gallery-item {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 1.5rem;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.3s ease;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.planet-card:hover,
+.gallery-item:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.55);
+}
+
+/* MEDIA */
+.planet-img,
+.gallery-media {
+    width: 100%;
+    max-width: 350px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+    margin: auto;
+}
+
+.iframe-large {
+    height: 350px;
+}
+
+/* TITLES */
+h3 a {
+    color: #9bc6ff;
+    text-decoration: none;
+}
+
+h3 a:hover {
+    color: #70b4ff;
+}
+</style>
+
+</head>
+
+<body>
+       <!-- Header -->
+  <header role="banner" aria-label="Site header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Big Planetarium homepage">
+        <!--  SVG logo -->
+        <svg width="44" height="44" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+          <circle cx="32" cy="32" r="30" fill="#04112b"></circle>
+          <circle cx="42" cy="22" r="6" fill="#00bcd4"></circle>
+          <path d="M6 50 C20 38, 44 38, 58 50" fill="none" stroke="#ffcc00" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <span class="brand">Planetarium</span>
+      </a>
+
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-list">Menu</button>
+        <ul id="nav-list" class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="planets.html">Planets</a></li>
+          <li><a href="gallery.html">Media</a></li>
+          <li><a href="#visit" class="visually-hidden-focusable">Visit</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section animation-fade" style="padding: 50px;">
+        <h1 class="hero-title">Planets of Our Solar System</h1>
+        <p class="hero-text">Explore each planet’s unique features, characteristics, and mysteries.</p>
+    </section>
+
+    <!-- PLANET GRID -->
+    <section class="container">
+        <h2 class="section-title">Our Solar System</h2>
+
+        <div>
+
+            <!-- Mars -->
+            <article class="planet-card animation-slide">
+                <img src="assets/images/planets/mars.png" alt="Mars">
+                <div>
+                    <h3><a href="mars.html">Mars</a></h3>
+                    <p>The Red Planet, home to the tallest volcano in the solar system and ancient riverbeds.</p>
+                </div>
+            </article>
+
+            <!-- Mercury -->
+            <article class="planet-card animation-slide">
+                <img src="assets/images/planets/mercury.png" alt="Mercury">
+                <div>
+                    <h3>Mercury</h3>
+                    <p>Smallest planet and closest to the Sun. Rocky, cratered, and extremely hot.</p>
+                </div>
+            </article>
+
+            <!-- Venus -->
+            <article class="planet-card animation-slide">
+                <img src="assets/images/planets/venus.png" alt="Venus">
+                <div>
+                    <h3>Venus</h3>
+                    <p>Thick, toxic atmosphere and extreme surface temperatures make it the hottest planet.</p>
+                </div>
+            </article>
+
+            <!-- Earth -->
+            <article class="planet-card animation-slide">
+                <img src="assets/images/planets/earth.png" alt="Earth">
+                <div>
+                    <h3>Earth</h3>
+                    <p>Our home—teeming with life, oceans, and a breathable atmosphere.</p>
+                </div>
+            </article>
+
+            <!-- Jupiter -->
+            <article class="planet-card animation-slide">
+                <img src="assets/images/planets/jupiter.png" alt="Jupiter">
+                <div>
+                    <h3>Jupiter</h3>
+                    <p>The gas giant known for its massive storms and Great Red Spot.</p>
+                </div>
+            </article>
+
+            <!-- Saturn -->
+            <article class="planet-card animation-slide">
+                <img src="assets/images/planets/saturn.png" alt="Saturn">
+                <div>
+                    <h3>Saturn</h3>
+                    <p>Beautiful icy rings and more than 80 moons orbit this giant world.</p>
+                </div>
+            </article>
+
+            <!-- Uranus -->
+            <article class="planet-card animation-slide">
+                <img src="assets/images/planets/uranus.png" alt="Uranus">
+                <div>
+                    <h3>Uranus</h3>
+                    <p>A tilted ice giant that rolls around the Sun on its side.</p>
+                </div>
+            </article>
+
+            <!-- Neptune -->
+            <article class="planet-card animation-slide">
+                <img src="assets/images/planets/neptune.png" alt="Neptune">
+                <div>
+                    <h3>Neptune</h3>
+                    <p>Deep blue color and the fastest winds in the solar system.</p>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>© 2025 Milky Way Planetarium - Accessible Space Education</p>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

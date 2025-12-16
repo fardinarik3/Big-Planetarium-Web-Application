@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Big Planetarium - Milky Way</title>
+  <meta name="description" content="An accessible prototype website explaining planets in the Milky Way.">
+  <!-- Fonts & icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/yourkitid.js" crossorigin="anonymous"></script>
+  <!-- AOS for scroll animations -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <!-- Main styles -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/accessibility.css">
+<style>
+  /* IFRAME */
+.iframe-wrapper {
+    grid-column: 1 / -1; 
+    display: flex;
+    justify-content: center;
+}
+
+.iframe-large {
+    width: 100%;
+    max-width: 1100px;     
+    height: 520px;         
+    border-radius: 18px;
+    border: none;
+    box-shadow: 
+        0 20px 50px rgba(0, 0, 0, 0.7),
+        inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+    background: #000;
+}
+</style>
+
+</head>
+<body class="page-home">
+  
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Header -->
+  <header role="banner" aria-label="Site header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Big Planetarium homepage">
+        <!-- SVG logo -->
+        <svg width="44" height="44" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+          <circle cx="32" cy="32" r="30" fill="#04112b"></circle>
+          <circle cx="42" cy="22" r="6" fill="#00bcd4"></circle>
+          <path d="M6 50 C20 38, 44 38, 58 50" fill="none" stroke="#ffcc00" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <span class="brand">Big Planetarium</span>
+      </a>
+
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-list">Menu</button>
+        <ul id="nav-list" class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="planets.html">Planets</a></li>
+          <li><a href="gallery.html">Media</a></li>
+          <li><a href="#visit" class="visually-hidden-focusable">Visit</a></li>
+        </ul>
+      </nav>
+
+      <div class="accessibility-controls" aria-hidden="false">
+        <button id="contrastToggle" aria-pressed="false" title="Toggle high contrast">High Contrast</button>
+        <button id="textInc" title="Increase text size">A+</button>
+        <button id="textDec" title="Decrease text size">A-</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero with particles background -->
+  <div id="hero" class="hero" role="img" aria-label="Starfield background showing the Milky Way">
+    <div id="particles-js" aria-hidden="true"></div>
+    <div class="hero-content container" id="main">
+      <h1 data-aos="fade-up">Explore the Milky Way</h1>
+      <p class="lead" data-aos="fade-up" data-aos-delay="120">
+        A welcoming, accessible introduction to our galaxy and the planets within it - for learners of every background.
+      </p>
+      <div class="hero-cta" data-aos="fade-up" data-aos-delay="240">
+        <a class="btn primary" href="planets.html">Discover Planets</a>
+        <a class="btn ghost" href="gallery.html">Media & Interactives</a>
+      </div>
+    </div>
+  </div>
+  
+
+  <!-- Main content -->
+  <main id="maincontent" class="container main-content" role="main">
+
+    <!-- MILKY WAY OVERVIEW -->
+<section aria-labelledby="milkyway-title">
+
+  <h2 id="milkyway-title">The Milky Way Galaxy</h2>
+  <p class="lead">
+    The Milky Way is the galaxy that contains our Solar System.
+    It is a vast collection of stars, planets, dust, and gas held together by gravity.
+  </p>
+
+  <ul class="feature-grid">
+
+    <!-- Card 1 -->
+    <li tabindex="0">
+      <i class="fa-solid fa-star" aria-hidden="true"></i>
+      <h3>What is the Milky Way?</h3>
+      <p>
+        The Milky Way is a spiral galaxy with hundreds of billions of stars.
+        Our Sun is just one of them.
+      </p>
+    </li>
+
+    <!-- Card 2 -->
+    <li tabindex="0">
+      <i class="fa-solid fa-earth-americas" aria-hidden="true"></i>
+      <h3>Our Place in Space</h3>
+      <p>
+        Earth is located in a small arm of the galaxy called the Orion Arm,
+        far from the crowded center.
+      </p>
+    </li>
+
+    <!-- Card 3 -->
+    <li tabindex="0">
+      <i class="fa-solid fa-galaxy" aria-hidden="true"></i>
+      <h3>Galaxy Structure</h3>
+      <p>
+        The Milky Way has a bright center, spiral arms, and a large halo of stars
+        surrounding it.
+      </p>
+    </li>
+
+    <!-- Card 4 -->
+    <li tabindex="0">
+      <i class="fa-solid fa-clock" aria-hidden="true"></i>
+      <h3>Size & Age</h3>
+      <p>
+        The galaxy is about 100,000 light-years wide and is over
+        13 billion years old.
+      </p>
+    </li>
+
+  </ul>
+
+</section>
+
+    <section id="visit" aria-labelledby="visit-heading" data-aos="fade-up">
+      <h2 id="visit-heading">Try our interactive</h2>
+      <p>Rotate a 3D planet model of the Milky Way galaxy</p>
+      <!-- INTERACTIVE IFRAME -->
+            <div class="gallery-item animation-slide iframe-wrapper">
+                <iframe 
+                    src="https://eyes.nasa.gov/apps/solar-system/#/"
+                    class="gallery-media iframe-large"
+                    loading="lazy">
+                </iframe>
+            </div>
+    </section>
+
+    <section class="features" aria-labelledby="features-heading" data-aos="fade-left">
+      <h2 id="features-heading">Designed for everyone</h2>
+      <ul class="feature-grid">
+        <li>
+          <svg class="icon" width="52" height="52" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M2 12h20" stroke="#00bcd4" stroke-width="1.5" fill="none"/></svg>
+          <h3>Perceivable</h3>
+          <p>Alt text, captions, high contrast and scalable text to ensure content is visible and understandable.</p>
+        </li>
+        <li>
+          <svg class="icon" width="52" height="52" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" stroke="#ffcc00" stroke-width="1.5" fill="none"/></svg>
+          <h3>Operable</h3>
+          <p>Keyboard navigation, clear focus indicators and predictable menus so everyone can navigate easily.</p>
+        </li>
+        <li>
+          <svg class="icon" width="52" height="52" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2" stroke="#b4dff5" stroke-width="1.5" fill="none"/></svg>
+          <h3>Understandable</h3>
+          <p>Plain language, consistent layout and short instructions make learning straightforward.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="featured-planet" aria-labelledby="featured-heading" data-aos="zoom-in">
+      <h2 id="featured-heading">Featured Planet: Mars</h2>
+      <article class="planet-card" aria-labelledby="mars-title">
+        <img src="assets/images/planets/mars.png" alt="Red rocky surface of Mars photographed from orbit" width="420" height="260" />
+        <div class="planet-body">
+          <h3 id="mars-title">Mars - The Red Planet</h3>
+          <p>Small, rocky planet with polar ice caps and the largest volcano in the solar system - Olympus Mons.</p>
+          <div class="card-actions">
+            <a class="btn" href="planets.html#mars">Learn more</a>
+          </div>
+        </div>
+      </article>
+      <div class="sr-only" id="mars-transcript">Transcript: Mars is a cold desert world with a thin atmosphere...</div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer role="contentinfo" aria-label="Site footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Big Planetarium - Accessibility-first educational content.</p>
+    </div>
+  </footer>
+
+  <!-- Libraries -->
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js" defer></script>
+
+  <!-- Main JS -->
+  <script src="assets/js/script.js" defer></script>
+  <script src="assets/js/accessibility.js" defer></script>
+</body>
+</html>

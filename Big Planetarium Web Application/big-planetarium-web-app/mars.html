@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mars | Space Explorer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/accessibility.css">
+
+  <!-- Icon CDN -->
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<a href="#main" class="skip-link">Skip to content</a>
+
+<!-- Header -->
+  <header role="banner" aria-label="Site header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Big Planetarium homepage">
+        <!-- SVG logo -->
+        <svg width="44" height="44" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+          <circle cx="32" cy="32" r="30" fill="#04112b"></circle>
+          <circle cx="42" cy="22" r="6" fill="#00bcd4"></circle>
+          <path d="M6 50 C20 38, 44 38, 58 50" fill="none" stroke="#ffcc00" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <span class="brand">Space Explorer</span>
+      </a>
+
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-list">Menu</button>
+        <ul id="nav-list" class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="planets.html">Planets</a></li>
+          <li><a href="gallery.html">Media</a></li>
+          <li><a href="#visit" class="visually-hidden-focusable">Visit</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+<!-- MAIN -->
+<main id="main" class="container">
+
+  <!-- HERO -->
+<section class="hero">
+  <div class="hero-content container">
+    <h1>Mars - The Red Planet</h1>
+    <p class="lead">
+      Explore the mysterious world that could become humanity’s next frontier.
+    </p>
+  </div>
+</section>
+
+  <!-- OVERVIEW -->
+  <section class="collapsible">
+    <h2>Overview</h2>
+    <p>
+      Mars is the fourth planet from the Sun, known for its red appearance caused by
+      iron oxide. Scientists believe liquid water once flowed on its surface.
+    </p>
+  </section>
+
+  <!-- PLANET CARD (THIS IS CRITICAL) -->
+  <section class="planet-card">
+    <img src="assets/images/planets/mars.png"
+         alt="High resolution image of Mars">
+
+    <div class="planet-body">
+      <h3>Mars Quick Facts</h3>
+      <ul>
+        <li><strong>Distance from Sun:</strong> 227.9 million km</li>
+        <li><strong>Length of Day:</strong> 24.6 hours</li>
+        <li><strong>Length of Year:</strong> 687 Earth days</li>
+        <li><strong>Moons:</strong> Phobos & Deimos</li>
+        <li><strong>Temperature:</strong> -153°C to 20°C</li>
+        <li><strong>Gravity:</strong> 38% of Earth</li>
+      </ul>
+
+      <div class="card-actions">
+        <a href="gallery.html" class="btn secondary">
+          <i class="fa-solid fa-images"></i> View Gallery
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEO -->
+  <section class="collapsible">
+    <h2>Explore Mars in 4K</h2>
+
+    <div class="media-grid">
+      <figure>
+        <iframe
+          src="https://cdn.pixabay.com/video/2023/07/05/170153-842720359_large.mp4"
+          title="NASA Mars 4K Video"
+          width="100%"
+          height="420"
+          allowfullscreen>
+        </iframe>
+      </figure>
+    </div>
+  </section>
+
+  <!-- BACK -->
+  <div style="margin-top:2rem">
+    <a href="planets.html" class="btn ghost">
+      <i class="fa-solid fa-arrow-left"></i> Back to Planets
+    </a>
+  </div>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="container">
+  <div class="footer-inner">
+    <p>© 2025 Space Explorer Planetarium</p>
+    <p>Accessible Space Education</p>
+  </div>
+</footer>
+
+</body>
+</html>
